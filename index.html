@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web | Inicio</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components/buttons.css">
+    <link rel="stylesheet" href="assets/css/components/cards.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container flex-between">
+            <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="Logo"></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="pages/sobre-nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="pages/contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Bienvenido a mi Sitio Web</h1>
+            <p>Estructura web moderna, limpia y escalable para GitHub Pages.</p>
+            <a href="pages/contacto.html" class="btn btn-primary">Contáctame</a>
+        </section>
+
+        <section class="gallery">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="assets/images/proyectos/logo-bola8" alt="logo-bola8" class="card-img" onerror="this.src='https://via.placeholder.com/400x250?text=Imagen+Local+Aqui'">
+                    <div class="card-content">
+                        <h3>Proyecto Demo</h3>
+                        <p>Esta es una tarjeta de demostración con estilos modulares.</p>
+                        <a href="#" class="btn btn-secondary">Ver más</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
